@@ -10,21 +10,74 @@ Part of **Aster — your digital companion.**
 
 > **Development status:** the free offline edition is feature-frozen and undergoing pre-release validation. Public installation packages have not yet been published here.
 
+[Screenshots](#screenshots) · [Features](#a-notebook-that-does-more) · [Privacy and offline use](#offline-is-the-foundation-not-a-limited-mode) · [Roadmap](#whats-next)
+
+## Screenshots
+
+### Everyday notes and rich documents
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="screenshots/notes-home.webp"><img src="screenshots/notes-home.webp" width="240" alt="Home — pinned notes and quick actions"></a><br><strong>Home — pinned notes and quick actions</strong></td>
+    <td align="center" valign="top"><a href="screenshots/rich-note.webp"><img src="screenshots/rich-note.webp" width="240" alt="Rich notes — text and pictures"></a><br><strong>Rich notes — text and pictures</strong></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="screenshots/drawing-annotation.webp"><img src="screenshots/drawing-annotation.webp" width="240" alt="Drawing and image annotation"></a><br><strong>Drawing and image annotation</strong></td>
+    <td align="center" valign="top"><a href="screenshots/image-layout.webp"><img src="screenshots/image-layout.webp" width="240" alt="Image placement and resizing"></a><br><strong>Image placement and resizing</strong></td>
+  </tr>
+</table>
+
+### Calculations, tables and graphs
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="screenshots/calculation-list.webp"><img src="screenshots/calculation-list.webp" width="240" alt="Calculation list and history"></a><br><strong>Calculation list and history</strong></td>
+    <td align="center" valign="top"><a href="screenshots/pricing-list.webp"><img src="screenshots/pricing-list.webp" width="240" alt="Pricing list — totals and balance due"></a><br><strong>Pricing list — totals and balance due</strong></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="screenshots/table.webp"><img src="screenshots/table.webp" width="240" alt="Data table with averages"></a><br><strong>Data table with averages</strong></td>
+    <td align="center" valign="top"><a href="screenshots/chart.webp"><img src="screenshots/chart.webp" width="240" alt="Bar chart from data"></a><br><strong>Bar chart from data</strong></td>
+  </tr>
+</table>
+
+### Code, language and backup
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="screenshots/source-editor.webp"><img src="screenshots/source-editor.webp" width="240" alt="Standalone source and text editor"></a><br><strong>Standalone source and text editor</strong></td>
+    <td align="center" valign="top"><a href="screenshots/code-block.webp"><img src="screenshots/code-block.webp" width="240" alt="Syntax-highlighted code block"></a><br><strong>Syntax-highlighted code block</strong></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="screenshots/bengali-home.webp"><img src="screenshots/bengali-home.webp" width="240" alt="বাংলা — Bengali interface"></a><br><strong>বাংলা — Bengali interface</strong></td>
+    <td align="center" valign="top"><a href="screenshots/automatic-backup.webp"><img src="screenshots/automatic-backup.webp" width="240" alt="Automatic local backups"></a><br><strong>Automatic local backups</strong></td>
+  </tr>
+</table>
+
+### PDF export
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="screenshots/pdf-export.webp"><img src="screenshots/pdf-export.webp" width="680" alt="Example PDF output — standard and printer-friendly layouts"></a><br><strong>Example PDF output — standard and printer-friendly layouts</strong></td>
+  </tr>
+</table>
+
+*Images from the M1.4.6 in-app user guide using example notes and data; some show individual tools rather than the whole screen. Select any image to see it at full size.*
+
 ## A notebook that does more
 
 A quick reminder should be as easy to write as a detailed project. Aster Notes is designed to serve both, without requiring a separate app for every little task.
 
 | Workspace | What you can do |
 | --- | --- |
-| **Everyday notes** | Write and format notes, make checklists, organize with labels, search, set reminders and browse in grid or list view. |
+| **Everyday notes** | Write and format notes, make checklists, organize with folders and tags, search, set reminders and browse in grid or list view. |
 | **Rich documents** | Combine formatted text, headings, lists, links, pictures, drawings and structured blocks in a single note. |
 | **Drawing and annotation** | Sketch with pens, pencils, a brush and highlighter; add shapes, arrows and editable text to drawings and photographs. Resize and rearrange images without changing the original image file. |
-| **Numbers and calculations** | Use the calculator, retain calculation lists, track income and expenses, and carry results into notes. |
-| **Tables and graphs** | Capture structured information, visualize numerical data, plot mathematical functions and export tabular data as CSV. |
+| **Numbers and calculations** | Use the calculator, link results into a calculation list, add income and subtract expenses, and build pricing lists with discounts, tax and balance due. |
+| **Tables and graphs** | Capture structured information, use cell formulas and running balances, visualize numerical data, plot mathematical functions, and import or export CSV. |
 | **Voice notes** | Record and keep audio alongside written material. |
-| **Code and plain text** | Work with source files and syntax-highlighted code, with editing controls suited to programming. |
+| **Code and plain text** | Work with source files and syntax-highlighted code blocks, with line numbers, find and replace, indentation and a programming key row. Edit code, not execute it. |
 | **Private notes** | Protect selected notes with a separate lock and local encryption. |
-| **Export and backup** | Share notes, create PDFs and Markdown exports, and save or restore local backups. |
+| **Export and backup** | Share notes, create standard or printer-friendly PDFs and Markdown exports, and save, restore or schedule local backups. |
 | **Accessibility and language** | English and Bengali, adjustable text size, light and dark appearance, and layouts for portrait and landscape use. |
 
 ## A useful workspace for different kinds of work
@@ -43,7 +96,16 @@ A quick reminder should be as easy to write as a detailed project. Aster Notes i
 - Optional online integrations are separate from ordinary note-taking.
 - GitHub Gist integration supports deliberate import, push and pull; it needs a GitHub connection and your authorization.
 
-Aster Notes is designed to make it possible to keep your work even when a service is unavailable. Save regular backups, particularly before installing a test build or changing devices.
+Aster Notes is designed to make it possible to keep your work even when a service is unavailable. Save regular backups in a folder you control, particularly before installing a test build or changing devices. Automatic backups depend on Android's background scheduling; files merely opened from device storage are not included. A lost private-notes password cannot be recovered. A PDF exported from a private note is not encrypted.
+
+## Tools that stay with your notes
+
+- **Calculation list:** link calculator results to a note, add or subtract amounts, and keep a running net total with the underlying calculations intact.
+- **Pricing list:** calculate quantities, unit prices, discounts, tax and payments. It is a working list, not a statutory tax invoice.
+- **Tables and charts:** work with formulas, totals and averages, CSV files, linked charts and mathematical function graphs.
+- **Drawing and layout:** use pens, adjustable colors, opacity, shapes and editable annotations. Put pictures beside text or other pictures; narrow layouts stack automatically. Physical-device validation of these placements is still pending.
+- **Code and text editor:** edit local files and snippets with syntax highlighting and explicit GitHub Gist transfers. Review changes and remove credentials before publishing a Gist.
+- **Templates:** reuse daily accounts, study notes or your own note layouts.
 
 ## Design philosophy
 
